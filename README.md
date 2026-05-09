@@ -1,6 +1,4 @@
-## 2. Student_record (html)
 
-```markdown
 # 📚 Student Record Management System
 
 A web-based student record management system built with HTML, CSS, and JavaScript. Add, view, edit, and delete student records easily.
